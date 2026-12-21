@@ -16,6 +16,6 @@ Commands learned:
 - `git merge --no-ff X – force a merge commit even when a fast-forward is possible
 - `git rebase X – copy my branch's commits on top of X's latest commit (new hashes, new parent)
 Rule to remember: never rebase commits that are already pushed to a shared branch – it rewrites history others depend on.
-Code: -
-Stuck on / question: When should a team prefer merge over rebase?
-SQL/DSA: -
+- Code: -
+- Stuck on / question: When should a team prefer merge over rebase?
+- SQL/DSA: -
