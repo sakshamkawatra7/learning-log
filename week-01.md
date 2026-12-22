@@ -1,4 +1,4 @@
-# Week 1 – Python basics (21–27 Dec 2026)
+# Week 1 – Python basics & SQL (21–27 Dec 2026)
 
 ## 2026-12-21 (Mon) – Week 1, Step 1
 Studied: SQLBolt lessons 1–3 (unwell, so CS50P lecture 0 moved to Tue)
